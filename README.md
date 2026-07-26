@@ -96,8 +96,9 @@ A field-force reporting platform with attendance, leave, expense, territory hier
 
 ## Connect With Me
 
+- Website: https://zerithonlabs.com/
 - GitHub: [github.com/Devnawjesh](https://github.com/Devnawjesh)
-- Email: nawjeshbd@gmail.com
+- Email: nawjeshsoyeb@gmail.com
 
 ---
 
